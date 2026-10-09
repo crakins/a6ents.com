@@ -1,0 +1,45 @@
+<!--
+  Launch banner — drop-in component.
+  Needs: launch-banner.css, app-store-badge.svg, your app icon.
+
+  To customise:
+    1. APP_STORE_URL  → replace both hrefs below
+    2. Icon / name    → .launch-banner__app img src + span text
+    3. Headline       → .launch-banner__title
+    4. Colours        → variables at the top of launch-banner.css
+    5. Confetti       → each <span>: --x/--y position, --c colour, --r rotation, --w/--h size.
+                        Add data-stack plus --sx/--sy to move a piece in the stacked (≤900px) layout.
+-->
+<div class="launch-banner">
+  <div class="launch-banner__confetti" aria-hidden="true">
+    <span style="--y:4%;--x:1%;--c:var(--lb-c1);--r:-12deg;"></span>
+    <span style="--y:-3%;--x:21%;--c:var(--lb-c3);--r:-20deg;--w:46px;--h:16px;"></span>
+    <span style="--y:14%;--x:28%;--c:var(--lb-c2);--r:28deg;"></span>
+    <span data-stack style="--y:3%;--x:48%;--sy:26%;--sx:6%;--c:var(--lb-c4);--r:18deg;--w:28px;--h:44px;"></span>
+    <span data-stack style="--y:20%;--x:54%;--sy:48%;--sx:88%;--c:var(--lb-c3);--r:-8deg;--w:44px;--h:18px;"></span>
+    <span style="--y:9%;--x:73%;--c:var(--lb-c4);--r:14deg;"></span>
+    <span style="--y:-4%;--x:88%;--c:var(--lb-c3);--r:22deg;--w:16px;--h:40px;"></span>
+    <span style="--y:22%;--x:97%;--c:var(--lb-c1);--r:30deg;"></span>
+    <span data-stack style="--y:62%;--x:43%;--sy:44%;--sx:3%;--c:var(--lb-c1);--r:40deg;"></span>
+    <span style="--y:72%;--x:-1%;--c:var(--lb-c3);--r:-24deg;--w:40px;--h:30px;"></span>
+    <span data-stack style="--y:78%;--x:34%;--sy:36%;--sx:92%;--c:var(--lb-c2);--r:-30deg;--w:30px;--h:46px;"></span>
+    <span style="--y:87%;--x:15%;--c:var(--lb-c1);--r:-14deg;--w:22px;--h:50px;"></span>
+    <span style="--y:93%;--x:51%;--c:var(--lb-c3);--r:20deg;--w:18px;--h:44px;"></span>
+    <span data-stack style="--y:78%;--x:58%;--sy:96%;--sx:30%;--c:var(--lb-c4);--r:12deg;"></span>
+    <span style="--y:58%;--x:94%;--c:var(--lb-c2);--r:24deg;--w:22px;--h:46px;"></span>
+    <span style="--y:81%;--x:97%;--c:var(--lb-c3);--r:16deg;"></span>
+    <span style="--y:91%;--x:78%;--c:var(--lb-c1);--r:-18deg;--w:48px;--h:24px;"></span>
+  </div>
+
+  <div class="launch-banner__copy">
+    <h2 class="launch-banner__title">New launch alert.<br>Ready. Set. Get.</h2>
+    <a href="APP_STORE_URL" class="launch-banner__badge" target="_blank" rel="noopener">
+      <img src="app-store-badge.svg" alt="Download on the App Store">
+    </a>
+  </div>
+
+  <a href="APP_STORE_URL" class="launch-banner__app" target="_blank" rel="noopener" tabindex="-1">
+    <img src="app-icon-512.png" alt="App icon">
+    <span>App Name</span>
+  </a>
+</div>
