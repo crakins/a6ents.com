@@ -30,7 +30,7 @@ const observer = new IntersectionObserver(
 
 document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 
-// Ajax form handling (contact form + waitlist signup)
+// Ajax form handling
 function wireAjaxForm(form, status, { sendingText, successText, idleText }) {
   form.addEventListener('submit', async e => {
     e.preventDefault();
@@ -67,10 +67,4 @@ wireAjaxForm(
   document.getElementById('contact-form'),
   document.getElementById('form-status'),
   { sendingText: 'Sending...', successText: 'Message sent! We\'ll be in touch soon.', idleText: 'Send Message' }
-);
-
-wireAjaxForm(
-  document.getElementById('waitlist-form'),
-  document.getElementById('waitlist-status'),
-  { sendingText: 'Joining...', successText: 'You\'re on the list! We\'ll email you at launch.', idleText: 'Notify Me' }
 );
