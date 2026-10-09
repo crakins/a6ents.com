@@ -492,16 +492,19 @@ ul {
   filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.5));
 }
 
-.btn--panda {
-  padding: 0.85rem 2rem;
-  background: linear-gradient(135deg, var(--panda), #5fc23a);
-  color: #06210a;
-  box-shadow: 0 4px 24px var(--panda-glow);
+.app-store-badge {
+  display: inline-block;
+  line-height: 0;
+  transition: transform var(--transition);
 }
 
-.btn--panda:hover {
+.app-store-badge img {
+  height: 53px;
+  width: auto;
+}
+
+.app-store-badge:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 32px var(--panda-glow);
 }
 
 /* ===========================
