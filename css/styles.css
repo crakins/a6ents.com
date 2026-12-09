@@ -786,6 +786,7 @@ ul {
 
 .hero__actions {
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
   gap: 1rem;
   justify-content: center;
@@ -810,76 +811,18 @@ ul {
   background: var(--surface);
 }
 
-.org {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  max-width: 960px;
+.org-wrap {
+  max-width: 1000px;
   margin: 0 auto;
+  overflow-x: auto;
 }
 
-.org__tier {
-  display: flex;
-  justify-content: center;
-  gap: 1rem;
+.org-svg {
+  display: block;
   width: 100%;
-}
-
-.org__tier--row .org__node {
-  flex: 1 1 0;
-  min-width: 0;
-}
-
-.org__tier:not(.org__tier--row) .org__node {
-  max-width: 360px;
-  width: 100%;
-}
-
-.org__link {
-  width: 2px;
-  height: 28px;
-  background: linear-gradient(180deg, var(--accent), var(--teal));
-  opacity: 0.5;
-}
-
-.org__node {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.1rem 1.25rem;
-  text-align: center;
-}
-
-.org__node h3 {
-  font-size: 1rem;
-  font-weight: 700;
-  margin-bottom: 0.3rem;
-}
-
-.org__node p {
-  font-size: 0.82rem;
-  color: var(--text-muted);
-  line-height: 1.5;
-}
-
-.org__tag {
-  display: inline-block;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: 0.4rem;
-}
-
-.org__node--human {
-  border-color: rgba(127, 216, 88, 0.4);
-}
-.org__node--human .org__tag { color: var(--panda); }
-
-.org__node--lead {
-  border-color: rgba(0, 136, 255, 0.5);
-  box-shadow: 0 0 32px var(--accent-glow);
+  min-width: 720px;
+  height: auto;
+  font-family: var(--font);
 }
 
 .factory__points {
@@ -900,11 +843,6 @@ ul {
 
 .factory__point strong { font-size: 0.95rem; }
 .factory__point span { font-size: 0.88rem; color: var(--text-muted); }
-
-@media (max-width: 720px) {
-  .org__tier--row { flex-direction: column; }
-  .org__tier--row .org__node { flex: none; }
-}
 
 /* ===========================
    Featured service card
