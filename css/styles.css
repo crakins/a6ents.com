@@ -827,9 +827,15 @@ ul {
 .org-svg {
   display: block;
   width: 100%;
-  min-width: 720px;
   height: auto;
   font-family: var(--font);
+}
+
+.org-svg--mobile { display: none; max-width: 420px; margin: 0 auto; }
+
+@media (max-width: 720px) {
+  .org-svg:not(.org-svg--mobile) { display: none; }
+  .org-svg--mobile { display: block; }
 }
 
 .factory__points {

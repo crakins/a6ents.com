@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg class="org-svg org-svg--mobile" viewBox="0 0 360 1050" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI Factory org chart: you talk to the Chief, who directs planning, build, and assurance agents">
+<defs>
+  <linearGradient id="m-card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171722"/><stop offset="1" stop-color="#101018"/></linearGradient>
+  <linearGradient id="m-wire" gradientUnits="userSpaceOnUse" x1="0" y1="330" x2="0" y2="1034"><stop offset="0" stop-color="#0088ff"/><stop offset="1" stop-color="#00d4aa"/></linearGradient>
+  <radialGradient id="m-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0088ff" stop-opacity=".35"/><stop offset="1" stop-color="#0088ff" stop-opacity="0"/></radialGradient>
+  <symbol id="m-bot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3v3"/><circle cx="12" cy="2.6" r=".8" fill="currentColor"/>
+    <rect x="4" y="6" width="16" height="13" rx="4"/>
+    <circle cx="9" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="15" cy="12" r="1.3" fill="currentColor" stroke="none"/>
+    <path d="M9.5 16h5"/><path d="M2 11v3M22 11v3"/>
+  </symbol>
+</defs>
+<path d="M180 330V1034" stroke="url(#m-wire)" stroke-width="2" stroke-opacity=".6" fill="none" stroke-linecap="round"/>
+<g>
+  <circle cx="40" cy="48" r="28" fill="#7fd858" fill-opacity=".14" stroke="#7fd858" stroke-opacity=".7"/>
+  <circle cx="40" cy="41" r="8" fill="none" stroke="#7fd858" stroke-width="1.8"/>
+  <path d="M24 64c2-10 8-14 16-14s14 4 16 14" fill="none" stroke="#7fd858" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="40" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#7fd858">You (or us)</text>
+  <rect x="84" y="14" width="266" height="62" rx="16" fill="#7fd858" fill-opacity=".1" stroke="#7fd858" stroke-opacity=".5"/>
+  <path d="M84 40l-14 8 14 6z" fill="#7fd858" fill-opacity=".1" stroke="#7fd858" stroke-opacity=".5" stroke-linejoin="round"/>
+  <text x="100" y="40" font-size="13.5" fill="#e4e4e7">“Build the onboarding flow</text>
+  <text x="100" y="60" font-size="13.5" fill="#e4e4e7">and ship it Friday.”</text>
+</g>
+<circle cx="180" cy="185" r="170" fill="url(#m-glow)"/>
+<g>
+  <rect x="80" y="120" width="200" height="130" rx="20" fill="url(#m-card)" stroke="#0088ff" stroke-opacity=".75" stroke-width="1.5"/>
+  <circle cx="180" cy="160" r="26" fill="#0088ff" fill-opacity=".18" stroke="#0088ff"/>
+  <use href="#m-bot" x="164" y="144" width="32" height="32" color="#339dff"/>
+  <text x="180" y="208" text-anchor="middle" font-size="20" font-weight="800" fill="#fff">Chief</text>
+  <text x="180" y="230" text-anchor="middle" font-size="12" fill="#a1a1aa">Factory Lead</text>
+</g>
+<g>
+  <path d="M168 268l12-11l12 11z" fill="#0088ff" fill-opacity=".12" stroke="#0088ff" stroke-opacity=".55" stroke-linejoin="round"/>
+  <rect x="47" y="268" width="266" height="62" rx="16" fill="#0088ff" fill-opacity=".12" stroke="#0088ff" stroke-opacity=".55"/>
+  <text x="63" y="294" font-size="13.5" fill="#e4e4e7">“On it. Briefing the team —</text>
+  <text x="63" y="314" font-size="13.5" fill="#e4e4e7">demo ready for your review.”</text>
+</g>
+<g>
+  <rect x="10.0" y="350" width="164" height="96" rx="16" fill="url(#m-card)" stroke="#ffffff" stroke-opacity=".09"/>
+  <circle cx="92" cy="380" r="20" fill="#0088ff" fill-opacity=".14" stroke="#0088ff" stroke-opacity=".55"/>
+  <use href="#m-bot" x="80" y="368" width="24" height="24" color="#0088ff"/>
+  <text x="92" y="420" text-anchor="middle" font-size="13.5" font-weight="700" fill="#f4f4f5">Product Manager</text>
+  <text x="92" y="436" text-anchor="middle" font-size="11" fill="#a1a1aa">Specs &amp; user stories</text>
+</g>
+<g>
+  <rect x="186.0" y="350" width="164" height="96" rx="16" fill="url(#m-card)" stroke="#ffffff" stroke-opacity=".09"/>
+  <circle cx="268" cy="380" r="20" fill="#0088ff" fill-opacity=".14" stroke="#0088ff" stroke-opacity=".55"/>
+  <use href="#m-bot" x="256" y="368" width="24" height="24" color="#0088ff"/>
+  <text x="268" y="420" text-anchor="middle" font-size="13.5" font-weight="700" fill="#f4f4f5">Architect</text>
+  <text x="268" y="436" text-anchor="middle" font-size="11" fill="#a1a1aa">System design</text>
+</g>
+<circle cx="180" cy="398" r="4" fill="#00d4aa"/>
+<g>
+  <rect x="98.0" y="462" width="164" height="96" rx="16" fill="url(#m-card)" stroke="#ffffff" stroke-opacity=".09"/>
+  <circle cx="180" cy="492" r="20" fill="#0088ff" fill-opacity=".14" stroke="#0088ff" stroke-opacity=".55"/>
+  <use href="#m-bot" x="168" y="480" width="24" height="24" color="#0088ff"/>
+  <text x="180" y="532" text-anchor="middle" font-size="13.5" font-weight="700" fill="#f4f4f5">Designer</text>
+  <text x="180" y="548" text-anchor="middle" font-size="11" fill="#a1a1aa">UX &amp; UI</text>
+</g>
+<g>
+  <rect x="10.0" y="588" width="164" height="96" rx="16" fill="url(#m-card)" stroke="#ffffff" stroke-opacity=".09"/>
+  <circle cx="92" cy="618" r="20" fill="#00d4aa" fill-opacity=".14" stroke="#00d4aa" stroke-opacity=".55"/>
+  <use href="#m-bot" x="80" y="606" width="24" height="24" color="#00d4aa"/>
+  <text x="92" y="658" text-anchor="middle" font-size="13.5" font-weight="700" fill="#f4f4f5">Frontend &amp; Mobile</text>
+  <text x="92" y="674" text-anchor="middle" font-size="11" fill="#a1a1aa">Web &amp; native apps</text>
+</g>
+<g>
+  <rect x="186.0" y="588" width="164" height="96" rx="16" fill="url(#m-card)" stroke="#ffffff" stroke-opacity=".09"/>
+  <circle cx="268" cy="618" r="20" fill="#00d4aa" fill-opacity=".14" stroke="#00d4aa" stroke-opacity=".55"/>
+  <use href="#m-bot" x="256" y="606" width="24" height="24" color="#00d4aa"/>
+  <text x="268" y="658" text-anchor="middle" font-size="13.5" font-weight="700" fill="#f4f4f5">Backend &amp; Data</text>
+  <text x="268" y="674" text-anchor="middle" font-size="11" fill="#a1a1aa">APIs, services, data</text>
+</g>
+<circle cx="180" cy="636" r="4" fill="#00d4aa"/>
+<g>
+  <rect x="98.0" y="700" width="164" height="96" rx="16" fill="url(#m-card)" stroke="#ffffff" stroke-opacity=".09"/>
+  <circle cx="180" cy="730" r="20" fill="#00d4aa" fill-opacity=".14" stroke="#00d4aa" stroke-opacity=".55"/>
+  <use href="#m-bot" x="168" y="718" width="24" height="24" color="#00d4aa"/>
+  <text x="180" y="770" text-anchor="middle" font-size="13.5" font-weight="700" fill="#f4f4f5">Infrastructure</text>
+  <text x="180" y="786" text-anchor="middle" font-size="11" fill="#a1a1aa">CI/CD &amp; cloud</text>
+</g>
+<g>
+  <rect x="10.0" y="826" width="164" height="96" rx="16" fill="url(#m-card)" stroke="#ffffff" stroke-opacity=".09"/>
+  <circle cx="92" cy="856" r="20" fill="#f5a524" fill-opacity=".14" stroke="#f5a524" stroke-opacity=".55"/>
+  <use href="#m-bot" x="80" y="844" width="24" height="24" color="#f5a524"/>
+  <text x="92" y="896" text-anchor="middle" font-size="13.5" font-weight="700" fill="#f4f4f5">QA &amp; Test</text>
+  <text x="92" y="912" text-anchor="middle" font-size="11" fill="#a1a1aa">Tests &amp; regressions</text>
+</g>
+<g>
+  <rect x="186.0" y="826" width="164" height="96" rx="16" fill="url(#m-card)" stroke="#ffffff" stroke-opacity=".09"/>
+  <circle cx="268" cy="856" r="20" fill="#f5a524" fill-opacity=".14" stroke="#f5a524" stroke-opacity=".55"/>
+  <use href="#m-bot" x="256" y="844" width="24" height="24" color="#f5a524"/>
+  <text x="268" y="896" text-anchor="middle" font-size="13.5" font-weight="700" fill="#f4f4f5">Code Reviewer</text>
+  <text x="268" y="912" text-anchor="middle" font-size="11" fill="#a1a1aa">Reviews every change</text>
+</g>
+<circle cx="180" cy="874" r="4" fill="#00d4aa"/>
+<g>
+  <rect x="10.0" y="938" width="164" height="96" rx="16" fill="url(#m-card)" stroke="#ffffff" stroke-opacity=".09"/>
+  <circle cx="92" cy="968" r="20" fill="#f5a524" fill-opacity=".14" stroke="#f5a524" stroke-opacity=".55"/>
+  <use href="#m-bot" x="80" y="956" width="24" height="24" color="#f5a524"/>
+  <text x="92" y="1008" text-anchor="middle" font-size="13.5" font-weight="700" fill="#f4f4f5">Security</text>
+  <text x="92" y="1024" text-anchor="middle" font-size="11" fill="#a1a1aa">Audits &amp; secrets</text>
+</g>
+<g>
+  <rect x="186.0" y="938" width="164" height="96" rx="16" fill="url(#m-card)" stroke="#ffffff" stroke-opacity=".09"/>
+  <circle cx="268" cy="968" r="20" fill="#f5a524" fill-opacity=".14" stroke="#f5a524" stroke-opacity=".55"/>
+  <use href="#m-bot" x="256" y="956" width="24" height="24" color="#f5a524"/>
+  <text x="268" y="1008" text-anchor="middle" font-size="13.5" font-weight="700" fill="#f4f4f5">Release Manager</text>
+  <text x="268" y="1024" text-anchor="middle" font-size="11" fill="#a1a1aa">Ships to production</text>
+</g>
+<circle cx="180" cy="986" r="4" fill="#00d4aa"/>
+</svg>
