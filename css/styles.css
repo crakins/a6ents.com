@@ -799,9 +799,16 @@ ul {
   border: 1px solid var(--border);
 }
 
+.btn--ghost {
+  border: 1.5px solid rgba(0, 136, 255, 0.75);
+  background: #12121a;
+  box-shadow: 0 0 32px var(--accent-glow);
+}
+
 .btn--ghost:hover {
   transform: translateY(-2px);
   border-color: var(--accent);
+  box-shadow: 0 0 44px var(--accent-glow);
 }
 
 /* ===========================
@@ -856,20 +863,6 @@ ul {
 
 .card--featured .card__title { font-size: 1.4rem; }
 .card--featured .card__text { font-size: 1rem; max-width: 760px; }
-
-.card__badge {
-  position: absolute;
-  top: 1.25rem;
-  right: 1.25rem;
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #fff;
-  background: linear-gradient(135deg, var(--accent), var(--teal));
-  padding: 0.3rem 0.75rem;
-  border-radius: 999px;
-}
 
 .card__link {
   display: inline-block;
@@ -942,4 +935,20 @@ ul {
   max-width: 240px;
   border-radius: 22.5%;
   box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2), 0 14px 30px rgba(43, 38, 32, 0.25);
+}
+
+/* Compact launch banner */
+.launch.section { padding: clamp(1.5rem, 3vw, 2.5rem) 0; }
+.launch .launch-banner {
+  --lb-icon-size: 150px;
+  padding: 36px 56px 36px 40px;
+  gap: 32px;
+}
+.launch .launch-banner .launch-banner__title { font-size: 34px; margin-bottom: 20px; }
+.launch .launch-banner__badge { height: 44px; }
+.launch .launch-banner__app { font-size: 18px; gap: 14px; }
+@media (max-width: 900px) {
+  .launch .launch-banner { padding: 32px 20px; gap: 24px; --lb-icon-size: 120px; }
+  .launch .launch-banner .launch-banner__title { font-size: 26px; }
+  .launch .launch-banner__app { font-size: 16px; }
 }
